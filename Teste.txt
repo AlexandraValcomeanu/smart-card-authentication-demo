@@ -1,0 +1,14 @@
+PASS: No card rejected
+PASS: Trusted authorized card + correct PIN accepted
+PASS: Replay rejected
+PASS: Original challenge verifies
+PASS: Modified challenge rejected by actual RSA verification
+PASS: Trusted visitor lacks authorization
+PASS: Untrusted self-signed certificate rejected
+PASS: Wrong PIN attempt 1
+PASS: Wrong PIN attempt 2
+PASS: Wrong PIN attempt 3
+PASS: Correct PIN after blocking rejected
+PASS: Fresh lab state works
+PASS: Signing without PIN refused
+PASS: Swing GUI opened; inserting operator and authenticating with PIN produced ACCES PERMIS (virtual display, Linux/JDK 21).
