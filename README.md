@@ -56,6 +56,10 @@ The demonstration PIN is `123456` for all virtual cards.
 
 To run the built-in automated checks in IntelliJ, add `--self-test` to **Program arguments** in the run configuration for `SmartCardDemo.main()` and run it again.
 
+## Application Preview
+
+![Application Preview](Preview.png)
+
 ## Project structure
 
 ```text
